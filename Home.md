@@ -1,0 +1,8 @@
+Welcome to the ParallelSortSofiya wiki!
+The implemented three parallel sorting algorithms are described in papers:
+
+[Implementation of fast parallel sorting algorithm with C and MPI](https://www.researchgate.net/publication/310599525_IMPLEMENTATION_OF_FAST_PARALLEL_SORTING_ALGORITHM_WITH_C_AND_MPI?_sg=sAPX5Gurs5wgJQmDV_ofKwWo071Uq8L98GlF2CE31ZL4cjVI0rBcBmGgk-brub7b7SiHNQmmpLq_YTDKwFydV1GsSk7ML8XALwGbh5id.i_0_zmKSF57yzMEfxXyOUQghgR0wGuVKLKqgMFE2gGoKqOTcMX82VHjPGCVxUF5E6qxb9LX9nPCTVM31DzYopg)
+
+[Parallel quick sort with division in sub-rows](https://www.researchgate.net/publication/273453673_Performance_of_parallel_quick_sort_algorithm_with_division_in_sub-rows_on_Blue_GeneP)
+
+[Parallel merge sort](https://www.researchgate.net/publication/319425863_One_Approach_for_Parallel_Algorithms_Representation)
